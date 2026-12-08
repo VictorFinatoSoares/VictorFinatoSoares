@@ -39,6 +39,7 @@ Through the course and my own studies, I'm developing knowledge in areas such as
 * Object-oriented programming
 * Software development
 * Databases
+* AI
 * Software engineering concepts
 * Problem solving
 
